@@ -61,3 +61,9 @@ python3 report.py --live "coffee brewing" --max-price 0.0134
 仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
 
 Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+
+**[YouTube 评论密度](https://onefeedapi.com/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=youtube-api&utm_content=field_note)**
+
+按每千次观看评论数筛选访谈时，先检查评论数字段是否存在。数据缺失和实际零条需要分开统计。
+
+Do not rank videos with missing comment counts as zero engagement.

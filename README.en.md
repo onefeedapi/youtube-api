@@ -4,6 +4,29 @@
 
 For an interview shortlist, video b has 15 comments per thousand views and a has eight. Use the ranking to select videos. Reading viewer questions requires a separate comment lookup.
 
+<!-- task-install -->
+
+## Count distinct subtitle requests
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/youtube-comment-localization)
+
+```sh
+npx skills add onefeedapi/skills --skill youtube-comment-localization
+```
+
+Viewer A requests Spanish twice and viewer B requests Japanese once. Report three comments and two distinct requesters. Hide viewer identifiers.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[youtube-community-poll](https://github.com/onefeedapi/skills/tree/main/youtube-community-poll)
+
+`npx skills add onefeedapi/skills --skill youtube-community-poll`
+
+</details>
+
+<!-- /task-install -->
+
 ## Try the example and check the result
 
 Run from the repository root.

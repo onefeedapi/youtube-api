@@ -8,6 +8,31 @@ Rank videos by comments per thousand views. 对比相同关键词下的视频讨
 
 [中文接口说明](https://onefeedapi.com/zh/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=youtube-api) · [API reference](https://onefeedapi.com/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=youtube-api)
 
+<!-- task-install -->
+
+## 按独立需求统计字幕语言 · Count distinct subtitle requests
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/youtube-comment-localization)
+
+```sh
+npx skills add onefeedapi/skills --skill youtube-comment-localization
+```
+
+仅用已有评论。A 两次要求西语字幕，B 一次要求日语字幕。区分三条留言和两位请求者。
+
+Viewer A requests Spanish twice and viewer B requests Japanese once. Report three comments and two distinct requesters. Hide viewer identifiers.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[YouTube 社区帖子互动形式分析 · youtube-community-poll](https://github.com/onefeedapi/skills/tree/main/youtube-community-poll)
+
+`npx skills add onefeedapi/skills --skill youtube-community-poll`
+
+</details>
+
+<!-- /task-install -->
+
 ## 本地运行 · Offline demo
 
 Python 3.9+ · No key or installation required. All demo records are synthetic.

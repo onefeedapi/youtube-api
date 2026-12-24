@@ -4,6 +4,29 @@
 
 挑选访谈样本时，比较每千次播放带来的评论数。样例 b 的结果为 15，a 为 8。这个结果可以用来选片。要读具体留言，仍需单独获取评论正文。
 
+<!-- task-install -->
+
+## 按独立需求统计字幕语言
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/youtube-comment-localization)
+
+```sh
+npx skills add onefeedapi/skills --skill youtube-comment-localization
+```
+
+仅用已有评论。A 两次要求西语字幕，B 一次要求日语字幕。区分三条留言和两位请求者。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[YouTube 社区帖子互动形式分析](https://github.com/onefeedapi/skills/tree/main/youtube-community-poll)
+
+`npx skills add onefeedapi/skills --skill youtube-community-poll`
+
+</details>
+
+<!-- /task-install -->
+
 ## 示例与结果核对
 
 在仓库根目录运行。
